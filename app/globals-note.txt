@@ -1,0 +1,2 @@
+// This is just a re-export shim. The actual globals.css is in /styles/globals.css
+// In layout.tsx, import from: import "@/styles/globals.css"
